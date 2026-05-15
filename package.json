@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "openai": "^6.37.0"
+  },
+  "type": "module"
+}
